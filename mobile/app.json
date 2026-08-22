@@ -41,12 +41,8 @@
         "INTERNET",
         "ACCESS_NETWORK_STATE",
         "WAKE_LOCK",
-        "FOREGROUND_SERVICE",
-        "SYSTEM_ALERT_WINDOW",
-        "android.permission.READ_EXTERNAL_STORAGE",
-        "android.permission.WRITE_EXTERNAL_STORAGE",
-        "android.permission.ACCESS_MEDIA_LOCATION",
-        "android.permission.MODIFY_AUDIO_SETTINGS"
+        "ACCESS_MEDIA_LOCATION",
+        "MODIFY_AUDIO_SETTINGS"
       ]
     },
     "web": {
