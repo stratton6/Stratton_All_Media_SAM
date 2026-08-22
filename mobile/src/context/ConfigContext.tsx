@@ -13,7 +13,7 @@ interface ConfigContextType {
 }
 
 // Default fallback Render API or Localhost
-const DEFAULT_BACKEND_URL = 'https://stratton-media-api.onrender.com';
+const DEFAULT_BACKEND_URL = 'https://stratton-all-media-api.onrender.com';
 const LOCAL_DEV_URL = 'http://10.0.2.2:8000'; // Standard Android Emulator Localhost bridge
 
 const ConfigContext = createContext<ConfigContextType | undefined>(undefined);

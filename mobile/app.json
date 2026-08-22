@@ -18,7 +18,9 @@
       "supportsTablet": true,
       "bundleIdentifier": "com.stratton.allmedia",
       "infoPlist": {
-        "UIBackgroundModes": ["audio"],
+        "UIBackgroundModes": [
+          "audio"
+        ],
         "NSPhotoLibraryUsageDescription": "Stratton Media requires access to your media library to browse, play, and save videos and music.",
         "NSPhotoLibraryAddUsageDescription": "Stratton Media requires permission to save downloaded videos and audio tracks to your photo library."
       }
@@ -40,7 +42,11 @@
         "ACCESS_NETWORK_STATE",
         "WAKE_LOCK",
         "FOREGROUND_SERVICE",
-        "SYSTEM_ALERT_WINDOW"
+        "SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_MEDIA_LOCATION",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
       ]
     },
     "web": {
@@ -70,8 +76,9 @@
     ],
     "extra": {
       "eas": {
-        "projectId": "stratton-all-media-sam"
+        "projectId": "10b5c1ce-ea2f-4e40-8b18-53d7fc64ea7e"
       }
-    }
+    },
+    "owner": "stratton6"
   }
 }

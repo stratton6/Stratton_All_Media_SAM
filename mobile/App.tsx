@@ -1,8 +1,7 @@
 import React from 'react';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
-import { GestureHandlerRootView } from 'react-native-gesture-handler';
-import { StyleSheet } from 'react-native';
+import { View, StyleSheet } from 'react-native';
 
 import { ConfigProvider } from './src/context/ConfigContext';
 import { DownloadProvider } from './src/context/DownloadContext';
@@ -11,7 +10,7 @@ import { RootNavigator } from './src/navigation/RootNavigator';
 
 export default function App() {
   return (
-    <GestureHandlerRootView style={styles.container}>
+    <View style={styles.container}>
       <SafeAreaProvider>
         <ConfigProvider>
           <DownloadProvider>
@@ -22,7 +21,7 @@ export default function App() {
           </DownloadProvider>
         </ConfigProvider>
       </SafeAreaProvider>
-    </GestureHandlerRootView>
+    </View>
   );
 }
 
